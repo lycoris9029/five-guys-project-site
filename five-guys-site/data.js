@@ -2,11 +2,11 @@
 // 未提供的信息保持待补充；不要把示例状态当作真实交付状态。
 window.PROJECT_DATA = {
   members: [
-    { initials: 'PC', name: 'Luyu Niu', role: 'Project Manager', cases: ['Search Available Jobs','Create and Publish a Job Posting','Manage Accounts and Roles'] },
-    { initials: '02', name: 'Yuting Mei', role: 'Design Engineer', cases: ['Submit Job Application','Save Job Posting','Manage Job Posting'] },
-    { initials: '03', name: 'Xinyi Chen', role: 'Requirements Engineer', cases: ['Register Account','User Login','Update Applicant Profile'] },
-    { initials: '04', name: 'Peter Chen', role: 'Quality Assurance Engineer', cases: ['Update Application Stage', 'Review Submitted Applications'] },
-    { initials: '05', name: 'Spencer Hammack', role: 'Project Librarian', cases: ['Track Application Stage','Withdraw an Application','Extend to Job Offer'] }
+    { initials: 'LN', name: 'Luyu Niu', role: 'Project Manager', cases: ['Search Available Jobs','Create and Publish a Job Posting','Manage Accounts and Roles'] },
+    { initials: 'YM', name: 'Yuting Mei', role: 'Design Engineer', cases: ['Submit Job Application','Save Job Posting','Manage Job Posting'] },
+    { initials: 'XC', name: 'Xinyi Chen', role: 'Requirements Engineer', cases: ['Register Account','User Login','Update Applicant Profile'] },
+    { initials: 'PC', name: 'Peter Chen', role: 'Quality Assurance Engineer', cases: ['Update Application Stage', 'Review Submitted Applications'] },
+    { initials: 'SH', name: 'Spencer Hammack', role: 'Project Librarian', cases: ['Track Application Stage','Withdraw an Application','Extend to Job Offer'] }
   ],
   iterations: [
     { name: 'Iteration 1', short: 'Analysis & design', status: 'DELIVERED RELEASE v1.0', title: 'Start with a shared understanding.', description: 'Requirements and design artifacts establish the scope and structure of the recruiting system.', items: ['Project vision and requirements', 'Fully dressed use cases and domain model', 'Sequence diagrams and design class diagram'], url: 'https://github.com/baylor-csi5324-team3/recruiting-system/releases/tag/v1.0', linkLabel: 'View iteration 1 deliverables' },
@@ -19,7 +19,7 @@ window.PROJECT_DATA = {
     { title: 'Documentation', description: 'Requirements, use cases, and design artifacts.', url: 'downloads/Team3_Iteration2_Documentation.pdf' },
     {
       title: 'Implementation',
-      description: 'Iteration 2 implementation package.',
-      url: '/downloads/Team3_Iteration2_Implementation.zip'
+      description: 'Iteration 3 implementation package.',
+      url: '/downloads/Team3_FiveGuys_Iteration3_Implementation.zip'
     }  ]
 };
