@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="021fa583-7520-49c3-9e42-f9d4bc865de5" name="更改" comment="update url of Iteration 2" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;lycoris9029&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/lycoris9029/five-guys-project-site.git&quot;,
+    &quot;accountId&quot;: &quot;24ba3fa2-aedd-454b-a528-3e183b160183&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000916185972604" />
+      <entry key="S2" value="1.0978353739989033" />
+      <entry key="S5" value="1.3946375114291376" />
+      <entry key="S10" value="1.628201872231378" />
+      <entry key="S30" value="1.869672119081886" />
+      <entry key="S60" value="2.2071388539014505" />
+      <entry key="M2" value="3.2620508331352664" />
+      <entry key="M5" value="5.239043726868318" />
+      <entry key="M10" value="6.411162338161659" />
+      <entry key="M15" value="6.88803563326056" />
+      <entry key="M30" value="7.415826603292255" />
+      <entry key="H1" value="7.700504161563282" />
+      <entry key="H2" value="7.863503786179706" />
+      <entry key="H4" value="9.123507437760134" />
+      <entry key="D1" value="53.83183024057661" />
+      <entry key="W1" value="93.60700143113915" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="1.7542920788659346E-228" />
+      <entry key="M5" value="7.900248661092491E-92" />
+      <entry key="M10" value="2.810738098986191E-46" />
+      <entry key="M15" value="4.290885446177023E-31" />
+      <entry key="M30" value="6.550485055457362E-16" />
+      <entry key="H1" value="2.5593915400847424E-8" />
+      <entry key="H2" value="1.5998098449768156E-4" />
+      <entry key="H4" value="0.012648358964612038" />
+      <entry key="D1" value="0.4826945149141828" />
+      <entry key="W1" value="0.9011774951598849" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8350879194283694" />
+      <entry key="MS500" value="0.9646865597167298" />
+      <entry key="S2" value="1.08798731122999" />
+      <entry key="S5" value="1.3896197766295948" />
+      <entry key="S10" value="1.6252701975603674" />
+      <entry key="S30" value="1.8685510927461533" />
+      <entry key="S60" value="2.20649535303211" />
+      <entry key="M2" value="3.261605814591929" />
+      <entry key="M5" value="5.2387740436697126" />
+      <entry key="M10" value="6.411000373515758" />
+      <entry key="M15" value="6.887920304035014" />
+      <entry key="M30" value="7.415764870724516" />
+      <entry key="H1" value="7.7004722239790135" />
+      <entry key="H2" value="7.863647457778313" />
+      <entry key="H4" value="9.136145894991104" />
+      <entry key="D1" value="54.31451260869315" />
+      <entry key="W1" value="94.50817585784293" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3L7lN2RHj2JoUPtP3SAbSZdb40W" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "正在变基 main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Zhengshi Chen/Desktop/Software Engineering/offer-response-backend/five-guys-project-site",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Zhengshi Chen\Desktop\Software Engineering\offer-response-backend\five-guys-project-site" />
+      <recent name="C:\Users\Zhengshi Chen\Desktop\Software Engineering\offer-response-backend\five-guys-project-site\five-guys-site\downloads" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="021fa583-7520-49c3-9e42-f9d4bc865de5" name="更改" comment="" />
+      <created>1792812943608</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1792812943608</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="update url of Iteration 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="update url of Iteration 2" />
+  </component>
+</project>

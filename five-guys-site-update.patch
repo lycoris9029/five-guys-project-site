@@ -1,0 +1,48 @@
+--- a/five-guys-site/index.html
++++ b/five-guys-site/index.html
+@@ -55,8 +55,12 @@
+             </p>
+ 
+             <div class="actions">
+-                <a class="button" href="#iterations">
+-                    Explore our iterations <span>↗</span>
++                <a class="button" href="https://five-guys-recruiting.vercel.app"
++                   target="_blank" rel="noopener noreferrer">
++                    Launch recruiting system <span>↗</span>
++                </a>
++                <a class="text-link" href="#iterations">
++                    Explore our iterations →
+                 </a>
+                 <a class="text-link" href="#team">
+                     Meet the team →
+@@ -150,7 +154,8 @@
+                 <h3>Own your next step.</h3>
+                 <p>
+                     Search opportunities, apply for positions,
+-                    track application stages, and respond to offers.
++                    track application stages, withdraw applications,
++                    and respond to offers.
+                 </p>
+             </article>
+ 
+@@ -180,6 +185,10 @@
+             <span>Spring Data JPA</span>
+             <span>Maven</span>
+             <span>JUnit</span>
++            <span>React</span>
++            <span>PostgreSQL (Neon)</span>
++            <span>Render</span>
++            <span>Vercel</span>
+         </div>
+     </section>
+ 
+--- a/five-guys-site/data.js
++++ b/five-guys-site/data.js
+@@ -15,6 +15,6 @@
+     { title: 'Source repository', description: 'Implementation, commits, and collaboration.', url: 'https://github.com/baylor-csi5324-team3/recruiting-system' },
+     { title: 'Project board', description: 'Trello or Jira · tasks, ownership, and progress.', url: 'https://csi5324.atlassian.net/jira/software/projects/KAN/boards/1?filter=&groupBy=none' },
+     { title: 'Documentation', description: 'Requirements, use cases, and design artifacts.', url: 'https://docs.google.com/document/d/1NK1_mC86pCefdBCBaigEEdLV5yKWJGIi/edit' },
+-    { title: 'Implementation', description: 'Prototype walkthroughs and use case demos.', url: '' }
++    { title: 'Live recruiting system', description: 'Access the deployed Recruiting & Application Management System.', url: 'https://five-guys-recruiting.vercel.app' }
+   ]
+ };
